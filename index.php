@@ -17,7 +17,7 @@ if(!isset($_SESSION['username'])){
     echo "Welcome Student";
 }else {
     
-    echo "WELCOME Admin " . $_SESSION['username'];
+    echo "WELCOME " . $_SESSION['username'];
 }
 ?>
 
@@ -32,7 +32,11 @@ if(!isset($_SESSION['username'])){
 <body><br><br>
     <a id="edit_link" href="insert.php">ADD STUDENT</a>
     <br><br>
+    <?php if(isset($_SESSION['username'])){   ?>
     <a id="edit_link" href="logout.php">logout</a>
+    <?php } else { ?>
+        <a id="edit_link" href="login.php">Login</a>
+        <?php } ?>
     <center>
      <br><br>
      

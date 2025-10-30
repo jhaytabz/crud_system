@@ -14,6 +14,8 @@ $conn = connection();
 </head>
 <body>
     <br><br>
+        <a id="edit_link" href="index.php">Dashboard</a>
+    <br><br>
    
 
     <form action="<?php htmlspecialchars($_SERVER['PHP_SELF']) ?>" method="post">
